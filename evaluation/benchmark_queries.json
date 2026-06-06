@@ -1,0 +1,18 @@
+[
+  {
+    "query": "How do I create a RAG corpus in Vertex AI?",
+    "expected_url_contains": "rag-create-corpus"
+  },
+  {
+    "query": "How do I upload documents to a RAG corpus?",
+    "expected_url_contains": "rag"
+  },
+  {
+    "query": "How can I create an index for Vertex AI RAG?",
+    "expected_url_contains": "rag-create-corpus"
+  },
+  {
+    "query": "What API creates a RagCorpus?",
+    "expected_url_contains": "RagCorpus"
+  }
+]

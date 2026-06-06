@@ -1,0 +1,20 @@
+{
+  "local_hybrid": {
+    "recall@1": 0.75,
+    "recall@3": 0.75,
+    "recall@5": 0.75,
+    "mrr": 0.75
+  },
+  "qdrant_dense": {
+    "recall@1": 0.25,
+    "recall@3": 0.25,
+    "recall@5": 0.25,
+    "mrr": 0.25
+  },
+  "qdrant_hybrid": {
+    "recall@1": 0.75,
+    "recall@3": 0.75,
+    "recall@5": 0.75,
+    "mrr": 0.75
+  }
+}

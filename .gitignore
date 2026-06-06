@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.cache/
+*.log
+
+data/raw/
+vectorstore/qdrant/
+data/processed/*.parquet
+data/processed/*.npy

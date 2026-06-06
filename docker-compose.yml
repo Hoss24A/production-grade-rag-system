@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  rag-api:
+    build: .
+    container_name: google-cloud-rag
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./data:/app/data
+      - ./evaluation:/app/evaluation
+      - ./vectorstore:/app/vectorstore
+
+    environment:
+      - OLLAMA_HOST=http://host.docker.internal:11434
+
+    restart: unless-stopped

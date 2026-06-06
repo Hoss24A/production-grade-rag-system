@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+pyarrow
+requests
+sentence-transformers
+qdrant-client
+beautifulsoup4
+trafilatura
+lxml
+lxml_html_clean
